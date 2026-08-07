@@ -1,0 +1,32 @@
+{
+  "Changes": [
+    {
+      "LogName": "Xavier dialogue",
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Xavier",
+      "Entries": {
+        "Mon": "{{i18n: Xavier.Mon}}",
+        "Tue": "{{i18n: Xavier.Tue}}",
+        "Wed": "{{i18n: Xavier.Wed}}",
+        "Thu": "{{i18n: Xavier.Thu}}",
+        "Fri": "{{i18n: Xavier.Fri}}",
+        "Sat": "{{i18n: Xavier.Sat}}",
+        "Sun": "{{i18n: Xavier.Sun}}",
+
+        "AcceptBouquet":                      "{{i18n: Xavier.AcceptBouquet}}",
+        "RejectBouquet":                      "{{i18n: Xavier.RejectBouquet}}",
+        "RejectMermaidPendant_Under10Hearts": "{{i18n: Xavier.RejectPendant}}",
+        "divorced":                           "{{i18n: Xavier.Divorced}}",
+        "breakUp":                            "{{i18n: Xavier.BreakUp}}",
+        "MovieInvitation":                    "{{i18n: Xavier.MovieInvite}}",
+
+        "AcceptGift_(O)268": "{{i18n: Xavier.gift.starfruit}}",
+        "AcceptGift_(O)787": "{{i18n: Xavier.gift.battery}}",
+        "AcceptGift_(O)613": "{{i18n: Xavier.gift.apple}}",
+        "AcceptGift_(O)638": "{{i18n: Xavier.gift.cherry}}",
+        "AcceptGift_(O)614": "{{i18n: Xavier.gift.greentea}}",
+        "AcceptGift_(O)735": "{{i18n: Xavier.gift.beanhotpot}}"
+      }
+    }
+  ]
+}

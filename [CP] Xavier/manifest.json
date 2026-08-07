@@ -1,0 +1,11 @@
+{
+  "Name": "[CP] Xavier",
+  "Author": "YourName",
+  "Version": "0.1.0",
+  "Description": "Xavier Shen — a Deepspace Hunter seconded to Pelican Town on assignment. Custom NPC.",
+  "UniqueID": "YourName.Xavier",
+  "UpdateKeys": [],
+  "ContentPackFor": {
+    "UniqueID": "Pathoschild.ContentPatcher"
+  }
+}

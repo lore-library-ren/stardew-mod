@@ -1,0 +1,17 @@
+# OS cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*~
+*.bak
+
+# Stardew / SMAPI runtime — never commit logs or saves
+ErrorLogs/
+*.log
+SMAPI-latest.txt
+Saves/

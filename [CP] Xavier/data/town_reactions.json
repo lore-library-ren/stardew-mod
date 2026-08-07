@@ -1,0 +1,31 @@
+{
+  "Changes": [
+    {
+      // Town NPCs mention Xavier for 7 days after the intro event (conversation topic "XavierArrival").
+      // This is the SAFE, additive way to fold him into the world: we only add the topic-keyed
+      // line, never touching their normal day-of-week dialogue.
+      "LogName": "Marlon reacts to Xavier",
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Marlon",
+      "Entries": { "XavierArrival": "{{i18n: Marlon.XavierArrival}}" }
+    },
+    {
+      "LogName": "Demetrius reacts to Xavier",
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Demetrius",
+      "Entries": { "XavierArrival": "{{i18n: Demetrius.XavierArrival}}" }
+    },
+    {
+      "LogName": "Abigail reacts to Xavier",
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Abigail",
+      "Entries": { "XavierArrival": "{{i18n: Abigail.XavierArrival}}" }
+    },
+    {
+      "LogName": "Clint reacts to Xavier",
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Clint",
+      "Entries": { "XavierArrival": "{{i18n: Clint.XavierArrival}}" }
+    }
+  ]
+}

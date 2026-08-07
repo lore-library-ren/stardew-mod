@@ -1,0 +1,35 @@
+{
+  "Changes": [
+    {
+      "LogName": "Define Xavier as an NPC",
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "Entries": {
+        "Xavier": {
+          "DisplayName": "{{i18n: name.Xavier}}",
+          "Gender": "Male",
+          "Age": "Adult",
+          // proud / quiet / kind  ->  Polite + Neutral + Positive
+          "Manner": "Polite",
+          "SocialAnxiety": "Neutral",
+          "Optimism": "Positive",
+          "CanBeRomanced": true,
+          "CanVisitIsland": true,
+          "IntroductionsQuest": false,
+          "BirthSeason": "fall",
+          "BirthDay": "16",
+          "HomeRegion": "Town",
+          "SpawnIfMissing": true,
+
+          // HOMED IN THE VANILLA ADVENTURER'S GUILD for round 1 (no custom map yet).
+          // Phase 2: move this to a custom "room above the Guild" interior + warp.
+          // NOTE: the Guild unlocks after you kill 10 slimes — Marlon is your gateway. Thematic.
+          // Tiles are a guess; adjust if Xavier stands inside a wall.
+          "Home": [
+            { "Id": "Default", "Location": "AdventureGuild", "Tile": { "X": 4, "Y": 9 }, "Direction": "down" }
+          ]
+        }
+      }
+    }
+  ]
+}

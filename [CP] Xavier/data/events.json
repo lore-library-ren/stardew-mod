@@ -1,0 +1,35 @@
+{
+  "Changes": [
+    {
+      // ── INTRO: player enters the Adventurer's Guild; Marlon introduces Xavier. ──
+      // Fires once on first entry (events auto-mark-seen by ID).
+      // Sets conversation topic "XavierArrival" for 7 days -> town NPCs react (see town_reactions.json).
+      "LogName": "Xavier intro (Marlon introduces him)",
+      "Action": "EditData",
+      "Target": "Data/Events/AdventureGuild",
+      "Entries": {
+        "9920001/": "none/8 6/farmer 13 12 0 Marlon 8 6 3 Xavier 4 6 1/skippable/viewport 7 6 true/pause 600/faceDirection Marlon 2/speak Marlon \"{{i18n: Xavier.Intro.000}}\"/move Xavier 2 0 1/pause 300/speak Xavier \"{{i18n: Xavier.Intro.001}}\"/emote farmer 8/pause 400/speak Xavier \"{{i18n: Xavier.Intro.002}}\"/faceDirection Marlon 3/speak Marlon \"{{i18n: Xavier.Intro.003}}\"/emote Xavier 40/pause 500/speak Xavier \"{{i18n: Xavier.Intro.004}}\"/addConversationTopic XavierArrival 7/globalFade/viewport -1000 -1000/end dialogue Xavier \"{{i18n: Xavier.Intro.after}}\""
+      }
+    },
+    {
+      // ── 2-HEART: stargazing on the Mountain at night (astrophysicist). ──
+      // f Xavier 500  = 2 hearts (250 pts each).  t 2000 2600 = 8pm–2am.
+      "LogName": "Xavier 2-heart (stargazing)",
+      "Action": "EditData",
+      "Target": "Data/Events/Mountain",
+      "Entries": {
+        "9920002/f Xavier 500/t 2000 2600/": "moonlightJelly/47 20/farmer 80 16 2 Xavier 47 20 0/skippable/viewport 47 20 true/pause 800/faceDirection Xavier 1/speak Xavier \"{{i18n: Xavier.2Heart.000}}\"/pause 500/speak Xavier \"{{i18n: Xavier.2Heart.001}}\"/emote farmer 32/pause 500/speak Xavier \"{{i18n: Xavier.2Heart.002}}\"/pause 1000/globalFade/viewport -1000 -1000/end"
+      }
+    },
+    {
+      // ── 4-HEART: a sword lesson at the Guild. ──
+      // f Xavier 1000 = 4 hearts.
+      "LogName": "Xavier 4-heart (sword lesson)",
+      "Action": "EditData",
+      "Target": "Data/Events/AdventureGuild",
+      "Entries": {
+        "9920004/f Xavier 1000/": "none/7 8/farmer 12 10 0 Xavier 7 8 3/skippable/viewport 8 8 true/pause 500/faceDirection Xavier 2/speak Xavier \"{{i18n: Xavier.4Heart.000}}\"/move farmer -1 0 0/pause 400/speak Xavier \"{{i18n: Xavier.4Heart.001}}\"/emote farmer 32/pause 400/speak Xavier \"{{i18n: Xavier.4Heart.002}}\"/pause 800/globalFade/viewport -1000 -1000/end dialogue Xavier \"{{i18n: Xavier.4Heart.after}}\""
+      }
+    }
+  ]
+}

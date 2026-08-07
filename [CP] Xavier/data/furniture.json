@@ -1,0 +1,39 @@
+{
+  "Changes": [
+    {
+      // ── Bunny Plushie: buyable furniture (target = Egg Festival shop, spring). ──
+      // Mirrors the proven Caleb "Sunny Apple" pattern. Data/Furniture slash format:
+      //   id/type/tileSize/collision/??/price/??/name/??/sheetTarget
+      "LogName": "Define bunny plush furniture",
+      "Action": "EditData",
+      "Target": "Data/Furniture",
+      "Entries": {
+        "Xavier_BunnyPlush": "Xavier_BunnyPlush/decor/1 1/1 1/1/500/0/{{i18n: item.BunnyPlush.name}}/0/Mods\\{{ModId}}\\BunnyPlush/"
+      }
+    },
+    {
+      // Add it to the Egg Festival shop. If the ID "Festival_EggFestival" is wrong for your
+      // game version, the bunny simply won't show — check the SMAPI log and we'll correct it
+      // (fallback: use Festival_StardewValleyFair_StarTokens, which is verified-working).
+      "LogName": "Bunny plush in Egg Festival shop",
+      "Action": "EditData",
+      "Target": "Data/Shops",
+      "TargetField": [ "Festival_EggFestival", "Items" ],
+      "Entries": {
+        "Xavier_BunnyPlush": { "Id": "Xavier_BunnyPlush", "ItemId": "(F)Xavier_BunnyPlush", "Price": "500" }
+      }
+    },
+    {
+      // ── Clay Windchimes: defined now; delivery wired in phase 2. ──
+      // Phase 1 workaround: also gift these at 8 hearts (see events). Real calendar-birthday
+      // mail trigger (Data/TriggerActions on the player's birthday) is a phase-2 task.
+      // Reuses the plush sheet as placeholder art for now.
+      "LogName": "Define clay windchimes furniture",
+      "Action": "EditData",
+      "Target": "Data/Furniture",
+      "Entries": {
+        "Xavier_Windchimes": "Xavier_Windchimes/decor/1 1/1 1/1/0/0/{{i18n: item.Windchimes.name}}/0/Mods\\{{ModId}}\\BunnyPlush/"
+      }
+    }
+  ]
+}

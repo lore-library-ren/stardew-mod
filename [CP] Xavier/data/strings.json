@@ -1,0 +1,14 @@
+{
+  "Changes": [
+    {
+      "LogName": "Xavier schedule speech bubbles",
+      "Action": "EditData",
+      "Target": "Strings/schedules/Xavier",
+      "Entries": {
+        "Museum": "{{i18n: Xavier.schedule.museum}}",
+        "Mines":  "{{i18n: Xavier.schedule.mines}}",
+        "Guild":  "{{i18n: Xavier.schedule.guild}}"
+      }
+    }
+  ]
+}

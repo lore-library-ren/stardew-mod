@@ -1,0 +1,20 @@
+{
+  "Format": "2.6.1",
+
+  // {{Nickname}} = the farmer's name, available in every i18n line.
+  "DynamicTokens": [
+    { "Name": "Nickname", "Value": "{{PlayerName}}" }
+  ],
+
+  "Changes": [
+    {
+      "Action": "Include",
+      "FromFile": "data/character.json, data/gifts.json, data/schedule.json, data/dialogue.json, data/events.json, data/town_reactions.json, data/furniture.json, data/animations.json, data/strings.json"
+    },
+
+    { "LogName": "Xavier sprite",   "Action": "Load", "Target": "Characters/Xavier",          "FromFile": "assets/sprites/Xavier.png" },
+    { "LogName": "Xavier portrait", "Action": "Load", "Target": "Portraits/Xavier",           "FromFile": "assets/portraits/Xavier.png" },
+    { "LogName": "Plush spritesheet","Action": "Load", "Target": "Mods/{{ModId}}/BunnyPlush",  "FromFile": "assets/BunnyPlush.png" },
+    { "LogName": "Schedule strings", "Action": "Load", "Target": "Strings/schedules/Xavier",  "FromFile": "assets/Strings.json" }
+  ]
+}

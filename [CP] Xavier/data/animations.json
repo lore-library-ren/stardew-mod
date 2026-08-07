@@ -1,0 +1,12 @@
+{
+  "Changes": [
+    {
+      "LogName": "Xavier sleep animation (optional)",
+      "Action": "EditData",
+      "Target": "Data/animationDescriptions",
+      "Entries": {
+        "xavier_sleep": "20/20/20"
+      }
+    }
+  ]
+}
