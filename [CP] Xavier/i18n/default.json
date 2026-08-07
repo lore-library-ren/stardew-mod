@@ -51,12 +51,46 @@
   "Xavier.2Heart.002": "Do you see that little blue star? It's a planet called Uluru. It's only two hundred years old—very young, as planets go. Its flowers should be blooming by now.",
   "Xavier.2Heart.003": "You can stay, if you want. It's a good sky tonight.",
   "Xavier.2Heart.after": "I used to come here alone. Apparently, that has changed.",
+  
+  "Xavier.3Heart.000": "",
+  "Xavier.3Heart.001": "",
+  "Xavier.3Heart.002": "",
+  "Xavier.3Heart.after": "",
+
   "Xavier.4Heart.000": "You wanted to learn the sword. Marlon's the better teacher. But fine. Stance first.",
   "Xavier.4Heart.001": "Lighter. You're holding it as though it intends to argue with you. ...There. Better.",
   "Xavier.4Heart.002": "Not bad. Come back tomorrow. I'll be here.",
   "Xavier.4Heart.after": "...You learn quickly. Most of the changes I've experienced lately have been good. You're one of them.",
+  
+  "Xavier.5Heart.000": "",
+  "Xavier.5Heart.001": "",
+  "Xavier.5Heart.002": "",
+  "Xavier.5Heart.after": "",
+
+  "Xavier.6Heart.000": "",
+  "Xavier.6Heart.001": "",
+  "Xavier.6Heart.002": "",
+  "Xavier.6Heart.after": "",
+
   "Xavier.8Heart.000": "If I sleep for too long, wake me. You—and only you—have permission.",
+  "Xavier.8Heart.sleep": "",
+  "Xavier.8Heart.strawberries": "",
+  "Xavier.8Heart.choice.promise": "You—and only you—have permission.",
+  "Xavier.8Heart.choice.tease": "A small animal still needs its rest.",
+  "Xavier.8Heart.choice.stay": "",
+  "Xavier.8Heart.choice.leave": "",
   "Xavier.8Heart.after": "I slept well. I suppose it might have been because you were nearby.",
+  
+  "Xavier.10Heart.000": "",
+  "Xavier.10Heart.001": "",
+  "Xavier.10Heart.002": "",
+  "Xavier.10Heart.after": "",
+
+  "Xavier.14Heart.000": "",
+  "Xavier.14Heart.001": "",
+  "Xavier.14Heart.002": "",
+  "Xavier.14Heart.after": "",
+  
   
   "Alex.XavierArrival": "Xavier looks like he's about to fall asleep standing up. Then I challenged him to an arm wrestle. He wasn't.",
   "Marlon.XavierArrival": "Xavier and I fought Wanderers together, long before you came to this valley. The man doesn't say much. Says what matters, though.",
