@@ -2,56 +2,64 @@
   "name.Xavier": "Xavier",
 
   "Xavier.Mon": "...You're up early. So am I, apparently. Strange morning.",
-  "Xavier.Tue": "I charted a new cluster last night. Or I dreamed it. Hard to say, after a while.",
+  "Xavier.Tue": "I found an old roll of film last night. There are still a few shots left. I'm saving them for something worth remembering.",  
   "Xavier.Wed": "Wednesdays I go below. The rock remembers things. ...Don't ask what that means.",
   "Xavier.Thu": "Gunther's archives go back further than the Guild's. Older than Linkon, some of them. ...Thursdays, I read.",
   "Xavier.Fri": "Your town is loud on Fridays. I don't mind. Quiet gets heavy, after a few centuries.",
   "Xavier.Sat": "I napped by the river today. That's not a complaint. That's a field report.",
-  "Xavier.Sun": "Three hundred years, {{Nickname}}, and I still don't know what to do with a day off.",
+  "Xavier.Sun": "I checked the flowers this morning. Nothing yet. ...I'll check again tomorrow.",
 
-  "Xavier.schedule.museum": "...cross-referencing the migration logs with Gunther's geological survey.",
+  "Xavier.Sun.spring": "The flowers haven't bloomed yet. I checked. More than once.",
+  "Xavier.Sun.spring_rain": "The flowers should appreciate the rain. We can celebrate when they bloom.",
+  "Xavier.Sun.winter": "Everything looks dormant in winter. That doesn't mean nothing is changing beneath the soil.",
+  
+  
+  
+  "Xavier.schedule.museum": "...I'm comparing Gunther's geological survey with some old photographs. Landscapes remember change better than people do.",
   "Xavier.schedule.mines":  "...the rock gets older the deeper you go. So does whatever's waking up down there.",
   "Xavier.schedule.guild":  "...just sharpening. Don't mind me.",
 
-  "Xavier.AcceptBouquet": "...You're sure? Then yes. Yes. I'd like that more than I know how to say.",
+  "Xavier.AcceptBouquet": "...For me? Then yes. Everything we plant together seems to blossom without fail. Perhaps we will, too.",  
   "Xavier.RejectBouquet": "...Oh. No— that's alright. I understand. Better than most, probably.",
   "Xavier.RejectPendant": "This is... too fast. Not no. Just— not yet. Ask me again.",
   "Xavier.Divorced": "...So. Three hundred years of people leaving, and you're just one more. I'll manage. I always do.",
   "Xavier.BreakUp": "...I see. I thought— it's fine. Distance is something I'm good at.",
-  "Xavier.MovieInvite": "A film? With you. Yes. I could use the dark.",
-
-  "Xavier.gift.starfruit": "Starfruit. You know what these are called in Linkon? Nothing. We don't have them. ...Thank you, {{Nickname}}.",
+  "Xavier.MovieInvite": "A film? With you? Sure. Though I'm usually on the other side of the camera.",
+  
+  "Xavier.gift.starfruit": "A little star. Did you choose this because it reminded you of me? Thank you, {{Nickname}}."  
+  "Xavier.gift.flower": "A flower's birthday is the day it blooms. ...I suppose we should celebrate.",
   "Xavier.gift.battery":   "A battery. Useful. I'll find a use. Thank you.",
   "Xavier.gift.apple":     "An apple. Simple. Good. Thank you.",
   "Xavier.gift.cherry":    "Cherries. We grew something like these aboard the fleet. Never tasted right. These do.",
   "Xavier.gift.greentea":  "Green tea. You know exactly how I like my afternoons, {{Nickname}}. Thank you.",
-  "Xavier.gift.beanhotpot":"Bean hotpot. ...This is embarrassingly close to perfect. Did Marlon tell you?",
+  "Xavier.gift.beanhotpot":"Bean hotpot. ...This is a personal favorite of mine. Did Marlon tell you?",
+  "Xavier.gift.bunnyplush":"A rabbit. Soft, quiet, and prone to sleeping at inconvenient hours. I cannot imagine why it reminded you of me.",
   "Xavier.gift.love":      "...You didn't have to. But I'm glad you did.",
   "Xavier.gift.like":      "Thank you.",
-  "Xavier.gift.dislike":   "...Thank you.",
-  "Xavier.gift.hate":      "Hm. No.",
-  "Xavier.gift.neutral":   "Thanks.",
+  "Xavier.gift.dislike":   "...How strange.",
+  "Xavier.gift.hate": "I see. Is this a gift, or have I unknowingly offended you?",
+  "Xavier.gift.neutral": "Thanks.",
 
   "Xavier.Intro.000": "Ah— good timing. There's someone here you should meet.",
   "Xavier.Intro.001": "...So you're the farmer Marlon won't stop mentioning. I'm Xavier.",
   "Xavier.Intro.002": "I'm here on assignment. Something old has woken up deep beneath this valley. Your Adventure's Guild can't put it down alone.",
   "Xavier.Intro.003": "Xavier and I go way back. Cleared a nest of Wanderers in the Northern Ridge, years ago. He came because I asked. That means something, where he's from.",
-  "Xavier.Intro.004": "I'll be staying a while. Upstairs, when the room's sorted. ...Try not to notice if I vanish on Wednesdays.",
+  "Xavier.Intro.004": "I'll be staying a while. Here at the Adventurer's Guild upstairs, when the room's sorted.",
   "Xavier.Intro.after": "Find me if you need me, {{Nickname}}. Or don't. I'm very good at waiting.",
 
-  "Xavier.2Heart.000": "...You found me. I come up here for the dark. Light ruins the sky.",
-  "Xavier.2Heart.001": "That cluster. I've watched it for two hundred years. Drifted half a degree. Time does that.",
+  "Xavier.2Heart.000": "...You found me. I come here when I wish to see the stars clearly. Too much light can conceal what matters.",  "Xavier.2Heart.001": "That cluster. I've watched it for two hundred years. Drifted half a degree. Time does that.",
+  "Xavier.2Heart.001": "Do you see that little blue star? It's a little planet. Uluru. It’s only 200 years old. It’s a very young planet. However, Uluru’s flowers should be blooming.",
   "Xavier.2Heart.002": "You can stay. If you want. It's a good sky tonight.",
 
   "Xavier.4Heart.000": "You wanted to learn the sword. Marlon's the better teacher. But fine. Stance first.",
   "Xavier.4Heart.001": "Lighter. You're holding it like it weighs something. ...There. Better.",
   "Xavier.4Heart.002": "Not bad. Come back tomorrow. I'll be here. I'm always here.",
-  "Xavier.4Heart.after": "...You learn fast. Most people don't, around me. It's a nice change.",
-
+  "Xavier.4Heart.after": "...You learn fast. Most of the changes I've experienced lately have been good. You're one of them.",
+  
   "Marlon.XavierArrival": "Xavier and I fought Wanderers together, long before you came to this valley. The man doesn't say much. Says what matters, though.",
-  "Demetrius.XavierArrival": "Xavier Shen— the light-evol astrophysics work? We, ah... co-authored a paper once. I had no idea he was a Hunter. Or three hundred. He looks terrible for his age, clearly.",
-  "Abigail.XavierArrival": "Xavier let me hold his sword. It was warm. Like, actually warm. He said that was normal. ...Is that normal?",
-  "Clint.XavierArrival": "That blade of his... I helped temper the steel. The light-channeling core, though? That's his craft. Way above my anvil.",
+  "Demetrius.XavierArrival": "Xavier Shen— the astrophysicist? We, ah... co-authored a paper once. I had no idea he was a Hunter. Perhaps he'll consent to bringing me samples.",
+  "Abigail.XavierArrival": "Xavier let me hold his lightblade. It was warm. Like, actually warm. He said that was normal. ...Is that normal?",
+  "Clint.XavierArrival": "That lightblade of his... I helped temper the steel. The light-channeling core, though? That's his craft. Way above my anvil.",
 
   "item.BunnyPlush.name": "Bunny Plushie",
   "item.Windchimes.name": "Clay Windchimes"
