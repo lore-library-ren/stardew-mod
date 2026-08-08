@@ -2,20 +2,19 @@
   "Changes": [
     {
       // ── INTRO: player enters the Adventurer's Guild; Marlon introduces Xavier. ──
-      // Positions from whereami: Farmer (13,31), Marlon (13,1), Xavier (13,34) — bearskin rug.
-      // Camera locks on the rug (Farmer+Xavier). Marlon is at his post to the north; when he
-      // speaks his PORTRAIT shows in the dialogue box (his sprite is off-camera) — normal SDV.
-      // ID bumped 9920010 -> 9920011 so it replays on a save that already saw the last version.
+      // REAL map tiles (from whereami "Tile:", NOT the "Tile image index"):
+      //   Farmer (9,13) faces Xavier;  Xavier (7,13);  Marlon (10,13) by the fireplace.
+      // All three on the bearskin rug, in frame together.
+      // ID bumped 9920011 -> 9920012 so it replays.
       "LogName": "Xavier intro (Marlon introduces him)",
       "Action": "EditData",
       "Target": "Data/Events/AdventureGuild",
       "Entries": {
-        "9920011/": "none/13 32/farmer 13 31 2 Marlon 13 1 2 Xavier 13 34 0/skippable/viewport 13 32 true/pause 600/faceDirection farmer 0/speak Marlon \"{{i18n: Xavier.Intro.000}}\"/pause 300/faceDirection farmer 2/speak Xavier \"{{i18n: Xavier.Intro.001}}\"/emote farmer 8/pause 400/speak Xavier \"{{i18n: Xavier.Intro.002}}\"/faceDirection farmer 0/speak Marlon \"{{i18n: Xavier.Intro.003}}\"/emote Xavier 40/pause 500/faceDirection farmer 2/speak Xavier \"{{i18n: Xavier.Intro.004}}\"/addConversationTopic XavierArrival 7/globalFade/viewport -1000 -1000/end dialogue Xavier \"{{i18n: Xavier.Intro.after}}\""
+        "9920012/": "none/8 13/farmer 9 13 3 Marlon 10 13 3 Xavier 7 13 1/skippable/viewport 8 13 true/pause 600/faceDirection farmer 1/speak Marlon \"{{i18n: Xavier.Intro.000}}\"/pause 300/faceDirection farmer 3/speak Xavier \"{{i18n: Xavier.Intro.001}}\"/emote farmer 8/pause 400/speak Xavier \"{{i18n: Xavier.Intro.002}}\"/faceDirection farmer 1/speak Marlon \"{{i18n: Xavier.Intro.003}}\"/emote Xavier 40/pause 500/faceDirection farmer 3/speak Xavier \"{{i18n: Xavier.Intro.004}}\"/addConversationTopic XavierArrival 7/globalFade/viewport -1000 -1000/end dialogue Xavier \"{{i18n: Xavier.Intro.after}}\""
       }
     },
     {
       // ── 2-HEART: stargazing on the Mountain at night (astrophysicist). ──
-      // f Xavier 500 = 2 hearts.  t 2000 2600 = 8pm–2am.
       "LogName": "Xavier 2-heart (stargazing)",
       "Action": "EditData",
       "Target": "Data/Events/Mountain",
@@ -25,7 +24,6 @@
     },
     {
       // ── 4-HEART: a sword lesson at the Guild. ──
-      // f Xavier 1000 = 4 hearts.
       "LogName": "Xavier 4-heart (sword lesson)",
       "Action": "EditData",
       "Target": "Data/Events/AdventureGuild",
