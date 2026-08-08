@@ -24,7 +24,7 @@
   "Xavier.BreakUp": "...I see. I thought— it's fine. Distance is something I'm good at.",
   "Xavier.MovieInvite": "A film? With you? Sure. Though I'm usually on the other side of the camera.",
   
-  "Xavier.gift.starfruit": "A little star. Did you choose this because it reminded you of me? Thank you, {{Nickname}}."  
+  "Xavier.gift.starfruit": "A little star. Did you choose this because it reminded you of me? Thank you, {{Nickname}}.",  
   "Xavier.gift.flower": "A flower's birthday is the day it blooms. ...I suppose we should celebrate.",
   "Xavier.gift.battery":   "A battery. Useful. I'll find a use. Thank you.",
   "Xavier.gift.cherry":    "Cherries. We grew something like these aboard the fleet. Never tasted right. These do.",
@@ -113,7 +113,7 @@
   "Penny.XavierArrival": "Xavier recognized one of Gunther's oldest books. He even knew which edition it was... though he became rather vague when I asked how.",
   "Gil.XavierArrival": "Kid knows how to use a sword. Knows how to sleep through noise, too. He'll do fine.",
   "Vincent.XavierArrival": "I asked Xavier if he's a space bunny. He said that information is classified.",
-  "Jas.XavierArrival": "Xavier made little lights that looked like fireflies. He said the next time he'd give me bunny ears."
+  "Jas.XavierArrival": "Xavier made little lights that looked like fireflies. He said the next time he'd give me bunny ears.",
 
   "item.BunnyPlush.name": "Bunny Plushie",
   "item.Windchimes.name": "Clay Windchimes"

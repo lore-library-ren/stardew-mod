@@ -1,31 +1,29 @@
 {
   "Changes": [
-    {
-      // Town NPCs mention Xavier for 7 days after the intro event (conversation topic "XavierArrival").
-      // This is the SAFE, additive way to fold him into the world: we only add the topic-keyed
-      // line, never touching their normal day-of-week dialogue.
-      "LogName": "Marlon reacts to Xavier",
-      "Action": "EditData",
-      "Target": "Characters/Dialogue/Marlon",
-      "Entries": { "XavierArrival": "{{i18n: Marlon.XavierArrival}}" }
-    },
-    {
-      "LogName": "Demetrius reacts to Xavier",
-      "Action": "EditData",
-      "Target": "Characters/Dialogue/Demetrius",
-      "Entries": { "XavierArrival": "{{i18n: Demetrius.XavierArrival}}" }
-    },
-    {
-      "LogName": "Abigail reacts to Xavier",
-      "Action": "EditData",
-      "Target": "Characters/Dialogue/Abigail",
-      "Entries": { "XavierArrival": "{{i18n: Abigail.XavierArrival}}" }
-    },
-    {
-      "LogName": "Clint reacts to Xavier",
-      "Action": "EditData",
-      "Target": "Characters/Dialogue/Clint",
-      "Entries": { "XavierArrival": "{{i18n: Clint.XavierArrival}}" }
-    }
+    // Town NPCs mention Xavier for 7 days after the intro event (conversation topic "XavierArrival").
+    // SAFE + additive: we only add the topic-keyed line, never touching their normal day-of-week dialogue.
+    // Every NPC the writer gave a line to is wired here so the dialogue actually shows in-game.
+    { "LogName": "Alex reacts",      "Action": "EditData", "Target": "Characters/Dialogue/Alex",      "Entries": { "XavierArrival": "{{i18n: Alex.XavierArrival}}" } },
+    { "LogName": "Marlon reacts",    "Action": "EditData", "Target": "Characters/Dialogue/Marlon",    "Entries": { "XavierArrival": "{{i18n: Marlon.XavierArrival}}" } },
+    { "LogName": "Demetrius reacts", "Action": "EditData", "Target": "Characters/Dialogue/Demetrius", "Entries": { "XavierArrival": "{{i18n: Demetrius.XavierArrival}}" } },
+    { "LogName": "Abigail reacts",   "Action": "EditData", "Target": "Characters/Dialogue/Abigail",   "Entries": { "XavierArrival": "{{i18n: Abigail.XavierArrival}}" } },
+    { "LogName": "Clint reacts",     "Action": "EditData", "Target": "Characters/Dialogue/Clint",     "Entries": { "XavierArrival": "{{i18n: Clint.XavierArrival}}" } },
+    { "LogName": "Haley reacts",     "Action": "EditData", "Target": "Characters/Dialogue/Haley",     "Entries": { "XavierArrival": "{{i18n: Haley.XavierArrival}}" } },
+    { "LogName": "Sebastian reacts", "Action": "EditData", "Target": "Characters/Dialogue/Sebastian", "Entries": { "XavierArrival": "{{i18n: Sebastian.XavierArrival}}" } },
+    { "LogName": "Harvey reacts",    "Action": "EditData", "Target": "Characters/Dialogue/Harvey",    "Entries": { "XavierArrival": "{{i18n: Harvey.XavierArrival}}" } },
+    { "LogName": "Leah reacts",      "Action": "EditData", "Target": "Characters/Dialogue/Leah",      "Entries": { "XavierArrival": "{{i18n: Leah.XavierArrival}}" } },
+    { "LogName": "Evelyn reacts",    "Action": "EditData", "Target": "Characters/Dialogue/Evelyn",    "Entries": { "XavierArrival": "{{i18n: Evelyn.XavierArrival}}" } },
+    { "LogName": "Caroline reacts",  "Action": "EditData", "Target": "Characters/Dialogue/Caroline",  "Entries": { "XavierArrival": "{{i18n: Caroline.XavierArrival}}" } },
+    { "LogName": "Gus reacts",       "Action": "EditData", "Target": "Characters/Dialogue/Gus",       "Entries": { "XavierArrival": "{{i18n: Gus.XavierArrival}}" } },
+    { "LogName": "Marnie reacts",    "Action": "EditData", "Target": "Characters/Dialogue/Marnie",    "Entries": { "XavierArrival": "{{i18n: Marnie.XavierArrival}}" } },
+    { "LogName": "Kent reacts",      "Action": "EditData", "Target": "Characters/Dialogue/Kent",      "Entries": { "XavierArrival": "{{i18n: Kent.XavierArrival}}" } },
+    { "LogName": "Wizard reacts",    "Action": "EditData", "Target": "Characters/Dialogue/Wizard",    "Entries": { "XavierArrival": "{{i18n: Wizard.XavierArrival}}" } },
+    { "LogName": "Krobus reacts",    "Action": "EditData", "Target": "Characters/Dialogue/Krobus",    "Entries": { "XavierArrival": "{{i18n: Krobus.XavierArrival}}" } },
+    { "LogName": "Sam reacts",       "Action": "EditData", "Target": "Characters/Dialogue/Sam",       "Entries": { "XavierArrival": "{{i18n: Sam.XavierArrival}}" } },
+    { "LogName": "Elliott reacts",   "Action": "EditData", "Target": "Characters/Dialogue/Elliott",   "Entries": { "XavierArrival": "{{i18n: Elliott.XavierArrival}}" } },
+    { "LogName": "Penny reacts",     "Action": "EditData", "Target": "Characters/Dialogue/Penny",     "Entries": { "XavierArrival": "{{i18n: Penny.XavierArrival}}" } },
+    { "LogName": "Gil reacts",       "Action": "EditData", "Target": "Characters/Dialogue/Gil",       "Entries": { "XavierArrival": "{{i18n: Gil.XavierArrival}}" } },
+    { "LogName": "Vincent reacts",   "Action": "EditData", "Target": "Characters/Dialogue/Vincent",   "Entries": { "XavierArrival": "{{i18n: Vincent.XavierArrival}}" } },
+    { "LogName": "Jas reacts",       "Action": "EditData", "Target": "Characters/Dialogue/Jas",       "Entries": { "XavierArrival": "{{i18n: Jas.XavierArrival}}" } }
   ]
 }
