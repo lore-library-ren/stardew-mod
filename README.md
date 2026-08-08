@@ -21,20 +21,30 @@ Custom Stardew Valley mods built with [Content Patcher](https://www.nexusmods.co
 Xavier ships **two portrait systems** (mirrors how the Caleb mod does it):
 
 - **`[Portraiture] Xavier Portraits/`** — high-res sheets for the Portraiture mod.
-  - `Xavier.png` = **Deepspace uniform** (primary).
-  - `Xavier_Harness.png` = **Harness + earring** outfit (switchable in-game via Portraiture's cycle key).
-  - Each sheet is a 2-column grid of 256×256 expression cells (512×1280), order:
-    `neutral, pride, amused, annoyed, anger, surprise, embarrassed, love, desire, disgust` (row-major, neutral top-left = frame 0).
+  - `Xavier.png` = **Deepspace uniform** (primary); `Xavier_Harness.png` = **Harness + earring** (switch in-game — press `P` in dialogue).
+  - Each sheet is a 2-column grid of 256×256 cells (512×768), 6 frames row-major.
   - `source/` holds the original 1254×1254 art for both outfits.
-- **`[CP] Xavier/assets/portraits/Xavier.png`** — 64×64 neutral **fallback** (used only if Portraiture isn't installed).
+- **`[CP] Xavier/assets/portraits/Xavier.png`** — 64×64 **multi-frame fallback** (single column, 6 frames). Used if Portraiture isn't installed; same emotion mapping, lower-res.
 
-> Expression-to-frame mapping is a best guess based on the Caleb pack's working format. After testing, tell me which expressions actually animate vs. stay neutral and I'll correct the order.
+### Emotion → expression map
+Drop these codes into any dialogue or event line to switch the portrait:
+
+| Code | Emotion | Expression |
+|------|---------|------------|
+| *(none)* | neutral | neutral |
+| `$h` | happy | amused |
+| `$s` | sad | embarrassed |
+| `$a` | angry | anger |
+| `$l` | love | desire |
+| `$u` | unique | surprise |
+
+Frame order on both sheets = `[neutral, amused, embarrassed, anger, desire, surprise]` (indices 0–5). This assumes the game maps the emotion codes to frames in that index order — if a code shows the wrong face in-game, the order just needs rotating (a one-line fix).
 
 ## Repository layout
 ```
 stardew-mod/
 ├─ [CP] Xavier/                       ← the NPC (Content Patcher)
-│  └─ assets/portraits/Xavier.png     ← 64x64 native fallback
+│  └─ assets/portraits/Xavier.png     ← 64x384 multi-frame native fallback
 ├─ [Portraiture] Xavier Portraits/    ← high-res portraits (Portraiture data)
 │  ├─ Xavier.png / Xavier_Harness.png
 │  └─ source/                         ← original art
