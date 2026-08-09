@@ -6,13 +6,13 @@
       "Target": "Characters/schedules/Xavier",
       "Entries": {
         // time Location X Y facing  / ...   facing: 0 down 1 right 2 up 3 left
-        // Home = AdventureGuild. Outdoor tiles borrowed from known-good vanilla positions.
+        // Home = YourName.XavierRoom. Outdoor tiles borrowed from known-good vanilla positions.
         // *** VERIFY tiles — if Xavier walks into a wall, nudge the coords. ***
-        "spring": "700 AdventureGuild 4 9 2/1000 Mountain 46 20 1/1330 Town 61 100 2/1700 Mountain 31 20 2/2100 AdventureGuild 4 9 3/2400 AdventureGuild 4 9 0",
-        "summer": "700 AdventureGuild 4 9 2/1000 Mountain 46 20 1/1330 Beach 30 30 2/1800 Mountain 31 20 2/2100 AdventureGuild 4 9 3/2400 AdventureGuild 4 9 0",
-        "fall":   "700 AdventureGuild 4 9 2/1000 Mountain 46 20 1/1330 Forest 30 40 2/1700 Mountain 31 20 2/2100 AdventureGuild 4 9 3/2400 AdventureGuild 4 9 0",
-        "winter": "900 AdventureGuild 4 9 2/1200 Mountain 46 20 1/1500 Town 61 100 2/1900 AdventureGuild 4 9 3/2400 AdventureGuild 4 9 0",
-        "rain":   "700 AdventureGuild 4 9 2/1200 AdventureGuild 4 8 3/2400 AdventureGuild 4 9 0",
+        "spring": "700 YourName.XavierRoom 4 9 2/1000 Mountain 46 20 1/1330 Town 61 100 2/1700 Mountain 31 20 2/2100 YourName.XavierRoom 4 9 3/2400 YourName.XavierRoom 4 9 0",
+        "summer": "700 YourName.XavierRoom 4 9 2/1000 Mountain 46 20 1/1330 Beach 30 30 2/1800 Mountain 31 20 2/2100 YourName.XavierRoom 4 9 3/2400 YourName.XavierRoom 4 9 0",
+        "fall":   "700 YourName.XavierRoom 4 9 2/1000 Mountain 46 20 1/1330 Forest 30 40 2/1700 Mountain 31 20 2/2100 YourName.XavierRoom 4 9 3/2400 YourName.XavierRoom 4 9 0",
+        "winter": "900 YourName.XavierRoom 4 9 2/1200 Mountain 46 20 1/1500 Town 61 100 2/1900 YourName.XavierRoom 4 9 3/2400 YourName.XavierRoom 4 9 0",
+        "rain":   "700 YourName.XavierRoom 4 9 2/1200 YourName.XavierRoom 4 8 3/2400 YourName.XavierRoom 4 9 0",
 
         // WEEKLY RHYTHM (day-of-week keys override the season default):
         //   Mon/Tue/Fri/Sat = wandering (season schedules above)
@@ -23,9 +23,9 @@
         // use the `rain` schedule instead — tell me if you want strict reliability and
         // I'll add Caleb-style When:DayOfWeek patches.
         // The "Strings\schedules\Xavier:Key" refs show a speech bubble (data/strings.json).
-        "Wed":  "700 AdventureGuild 4 9 2/900 Mountain 45 20 2 \"Strings\\schedules\\Xavier:Mines\"/1600 Mountain 46 20 1/2100 AdventureGuild 4 9 3/2400 AdventureGuild 4 9 0",
-        "Thu":  "800 Town 18 16 0/1000 ArchaeologyHouse 16 5 0 \"Strings\\schedules\\Xavier:Museum\"/1500 ArchaeologyHouse 9 11 2 \"Strings\\schedules\\Xavier:Museum\"/1900 Town 47 71 2/2100 AdventureGuild 4 9 3/2400 AdventureGuild 4 9 0",
-        "Sun":  "900 AdventureGuild 4 9 2/1100 AdventureGuild 8 6 3 \"Strings\\schedules\\Xavier:Guild\"/1500 AdventureGuild 4 9 2/2100 AdventureGuild 4 9 3/2400 AdventureGuild 4 9 0"
+        "Wed":  "700 YourName.XavierRoom 4 9 2/900 Mountain 45 20 2 \"Strings\\schedules\\Xavier:Mines\"/1600 Mountain 46 20 1/2100 YourName.XavierRoom 4 9 3/2400 YourName.XavierRoom 4 9 0",
+        "Thu":  "800 Town 18 16 0/1000 ArchaeologyHouse 16 5 0 \"Strings\\schedules\\Xavier:Museum\"/1500 ArchaeologyHouse 9 11 2 \"Strings\\schedules\\Xavier:Museum\"/1900 Town 47 71 2/2100 YourName.XavierRoom 4 9 3/2400 YourName.XavierRoom 4 9 0",
+        "Sun":  "900 YourName.XavierRoom 4 9 2/1100 YourName.XavierRoom 8 6 3 \"Strings\\schedules\\Xavier:Guild\"/1500 YourName.XavierRoom 4 9 2/2100 YourName.XavierRoom 4 9 3/2400 YourName.XavierRoom 4 9 0"
       }
     }
   ]

@@ -21,12 +21,9 @@
           "HomeRegion": "Town",
           "SpawnIfMissing": true,
 
-          // HOMED IN THE VANILLA ADVENTURER'S GUILD for round 1 (no custom map yet).
-          // Phase 2: move this to a custom "room above the Guild" interior + warp.
-          // NOTE: the Guild unlocks after you kill 10 slimes — Marlon is your gateway. Thematic.
-          // Tiles are a guess; adjust if Xavier stands inside a wall.
+          // Lives in his custom room above the Adventurer's Guild (YourName.XavierRoom).
           "Home": [
-            { "Id": "Default", "Location": "AdventureGuild", "Tile": { "X": 4, "Y": 9 }, "Direction": "down" }
+            { "Id": "Default", "Location": "YourName.XavierRoom", "Tile": { "X": 4, "Y": 8 }, "Direction": "down" }
           ]
         }
       }

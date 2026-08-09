@@ -15,6 +15,11 @@
     { "LogName": "Xavier sprite",   "Action": "Load", "Target": "Characters/Xavier",          "FromFile": "assets/sprites/Xavier.png" },
     { "LogName": "Xavier portrait", "Action": "Load", "Target": "Portraits/Xavier",           "FromFile": "assets/portraits/Xavier.png" },
     { "LogName": "Plush spritesheet","Action": "Load", "Target": "Mods/{{ModId}}/BunnyPlush",  "FromFile": "assets/BunnyPlush.png" },
-    { "LogName": "Schedule strings", "Action": "Load", "Target": "Strings/schedules/Xavier",  "FromFile": "assets/Strings.json" }
+    { "LogName": "Schedule strings", "Action": "Load", "Target": "Strings/schedules/Xavier",  "FromFile": "assets/Strings.json" },
+
+    { "LogName": "Load Xavier room map", "Action": "Load", "Target": "Maps/YourName.XavierRoom", "FromFile": "assets/maps/XavierRoom.tmx" },
+    { "LogName": "Register Xavier room location", "Action": "EditData", "Target": "Data/Locations", "Entries": {
+        "YourName.XavierRoom": { "CreateOnLoad": { "MapPath": "Maps/YourName.XavierRoom" }, "DisplayName": "Xavier's Room" }
+      } }
   ]
 }
