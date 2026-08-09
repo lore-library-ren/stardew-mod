@@ -5,7 +5,7 @@
  
  
  <tileset firstgid="3425" name="weapons" tilewidth="16" tileheight="16" tilecount="72" columns="8">
-  <image source="TileSheets/weapons" width="128" height="144"/>
+  <image source="weapons.png" width="128" height="144"/>
  </tileset>
  <properties><property name="Warp" value="4 9 AdventureGuild 2 14"/></properties><layer id="1" name="Back" width="16" height="10">
   <data encoding="csv">
