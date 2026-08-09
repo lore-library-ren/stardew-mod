@@ -20,6 +20,12 @@
     { "LogName": "Load Xavier room map", "Action": "Load", "Target": "Maps/YourName.XavierRoom", "FromFile": "assets/maps/XavierRoom.tmx" },
     { "LogName": "Register Xavier room location", "Action": "EditData", "Target": "Data/Locations", "Entries": {
         "YourName.XavierRoom": { "CreateOnLoad": { "MapPath": "Maps/YourName.XavierRoom" }, "DisplayName": "Xavier's Room" }
-      } }
+      } },
+
+    { "LogName": "Guild door to Xavier's room", "Action": "EditMap", "Target": "Maps/AdventureGuild", "MapTiles": [
+        { "Position": { "X": 1, "Y": 13 }, "Layer": "Buildings", "SetTiles": [ { "Tilesheet": "townInterior", "Tile": 1053 } ], "SetProperties": { "Action": "Warp 4 8 YourName.XavierRoom" } },
+        { "Position": { "X": 1, "Y": 14 }, "Layer": "Buildings", "SetTiles": [ { "Tilesheet": "townInterior", "Tile": 1085 } ], "SetProperties": { "Action": "Warp 4 8 YourName.XavierRoom" } },
+        { "Position": { "X": 1, "Y": 15 }, "Layer": "Buildings", "SetTiles": [ { "Tilesheet": "townInterior", "Tile": 1117 } ], "SetProperties": { "Action": "Warp 4 8 YourName.XavierRoom" } }
+      ] }
   ]
 }
