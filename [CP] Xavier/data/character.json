@@ -23,7 +23,7 @@
 
           // Lives in his custom room above the Adventurer's Guild (YourName.XavierRoom).
           "Home": [
-            { "Id": "Default", "Location": "YourName.XavierRoom", "Tile": { "X": 13, "Y": 5 }, "Direction": "down" }
+            { "Id": "Default", "Location": "YourName.XavierRoom", "Tile": { "X": 5, "Y": 5 }, "Direction": "down" }
           ]
         }
       }
