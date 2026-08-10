@@ -1,6 +1,6 @@
 {
   "name.Xavier": "Xavier",
-
+  //Dayoftheweek Reactions
   "Xavier.Mon": "...You're up early. So am I, apparently. Strange morning.$s",
   "Xavier.Tue": "I found an old roll of film last night. There are still a few shots left. Let's capture some memories today.$l",  
   "Xavier.Wed": "Wednesdays I go below. It's dark but I have a light.",
@@ -8,15 +8,16 @@
   "Xavier.Fri": "Your town is loud on Fridays.$s",
   "Xavier.Sat": "I fell asleep by the river. A rabbit stayed beside me. I'm not sure which of us was keeping watch.$h",
   "Xavier.Sun": "I checked the flowers this morning. Nothing yet.$s#$e#...That was an hour ago. Should we check again now? $h",
-
+  //Seasonal Reactions
   "Xavier.Sun.spring": "The flowers haven't bloomed yet. I checked. More than once.",
   "Xavier.Sun.spring_rain": "The flowers should appreciate the rain. We can celebrate when they bloom.",
   "Xavier.Sun.winter": "Everything appears dormant in winter. There are many things reaching towards the sun beneath the soil.",
-  
+  //Xavier's Schedule
   "Xavier.schedule.museum": "...I'm comparing Gunther's geological survey with some old photographs. Landscapes remember change better than people do.",
   "Xavier.schedule.mines":  "...the rock gets older the deeper you go. So does whatever's waking up down there.",
   "Xavier.schedule.guild": "...just maintaining my lightblade. Even small animals need a way to retaliate.",
-  
+  "Xavier.schedule.bathhouse": "",
+  //Relationship Status Reactions
   "Xavier.AcceptBouquet": "...For me? Then yes. Everything we plant together seems to blossom without fail. Perhaps we will too.$l",  
   "Xavier.RejectBouquet": "...Oh. No— that's alright.$s",
   "Xavier.AcceptPendant": "Are you asking me to stay by your side until the end of time?$h#$e# Let the stars be my witness. You have left such a deep mark on me. #$e# My deepest wish is to be your sanctuary.#$e# I will spend every day of our lives together earning this love you've shown me.$l",
@@ -28,14 +29,12 @@
   "Xavier.WeddingDay": "Today is the day we make our vows, {{Nickname}}. Like the universe, our vows will endure until the end of time.$l",
   "Xavier.Divorced": "...So. I thought I'd prepared better for this. I'll manage. I always do.$s",
   "Xavier.BreakUp": "...I see. I thought— it's fine. Distance is something I'm good at.$s",
-  "Xavier.MovieInvite": "A film? With you? Sure.$h",
-
-  "dialogue.HitBySlightshot": "Stick to melee. Your aim with that thing is terrible.$a",
-  "dialogue.DumpsterDiverComment": "People throw many useful things away. But I would avoid being seen doing that.$s",  
+ 
   "spousejealous_Xavier1": "Talking to {0}? Does he train you in combat too? What's next, he'll watch the stars with you?$a",
   "spousejealous_Xavier2": "I saw you with {0}. Don't forget where your santuary is, {{Nickname}}$s",
   "spousejealous_Xavier3": "What is this gift from {0}. Is this what counts as courtship these days?$a",
   "spousejealous_Xavier4": "Did {0} give you that? I can gift you a better one. Here I'll return it to them.$h",
+  //Gift Reactions
   "Xavier.gift.starfruit": "A little star. Did you choose this because it reminded you of me? Thank you, {{Nickname}}.$l",  
   "Xavier.gift.flower": "A flower's birthday is the day it blooms. ...I suppose we should celebrate.$l",
   "Xavier.gift.battery":   "A battery. A little spark of light lives in here. Thank you.$u",
@@ -55,7 +54,7 @@
   "Xavier.gift.dislike":   "...How strange.$s",
   "Xavier.gift.hate": "I see. Is this a gift, or have I unknowingly offended you?$a",
   "Xavier.gift.neutral": "Thanks.",
-
+  //Relationship Progression
   "Xavier.Intro.000": "Ah— good timing. There's someone here you should meet.",
   "Xavier.Intro.001": "...So you're the farmer Marlon told me about. Good with a sword, he said. I'm Xavier.",
   "Xavier.Intro.002": "I'm here on assignment. Something old has woken up deep beneath this valley. Your Adventurer’s Guild can't put it down alone.$s",
@@ -108,7 +107,7 @@
   "Xavier.14Heart.002": "",
   "Xavier.14Heart.after": "",
   
-  
+  //Townie Reactions
   "Alex.XavierArrival": "Xavier looks like he's about to fall asleep standing up. Then I challenged him to an arm wrestle. He wasn't.",
   "Marlon.XavierArrival": "Xavier and I fought Wanderers together, long before you came to this valley. The man doesn't say much. Says what matters, though.",
   "Demetrius.XavierArrival": "Xavier Shen— the astrophysicist? We, ah... co-authored a paper once. I had no idea he was a Hunter. Perhaps he'll consent to bringing me samples.",
@@ -131,7 +130,11 @@
   "Gil.XavierArrival": "Kid knows how to use a sword. Knows how to sleep through noise, too. He'll do fine.",
   "Vincent.XavierArrival": "I asked Xavier if he's a space bunny. He said that information is classified.",
   "Jas.XavierArrival": "Xavier made little lights that looked like fireflies. He said the next time he'd give me bunny ears.",
-
+  //Reactions in Town
+  "Xavier.MovieInvite": "A film? With you? Sure.$h",
+  "dialogue.HitBySlightshot": "Stick to melee. Your aim with that thing is terrible.$a",
+  "dialogue.DumpsterDiverComment": "People throw many useful things away. But I would avoid being seen doing that.$s",  
+  //Origional Itemsd
   "item.BunnyPlush.name": "Bunny Plushie",
   "item.Windchimes.name": "Clay Windchimes"
 }
