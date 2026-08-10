@@ -20,6 +20,9 @@
         "breakUp":                            "{{i18n: Xavier.BreakUp}}",
         "MovieInvitation":                    "{{i18n: Xavier.MovieInvite}}",
 
+        "HitBySlingshot":      "{{i18n: Xavier.HitBySlingshot}}",
+        "DumpsterDiveComment": "{{i18n: Xavier.DumpsterDiveComment}}",
+
         "AcceptGift_(O)268": "{{i18n: Xavier.gift.starfruit}}",
         "AcceptGift_(O)787": "{{i18n: Xavier.gift.battery}}",
         "AcceptGift_(O)613": "{{i18n: Xavier.gift.apple}}",
@@ -27,6 +30,31 @@
         "AcceptGift_(O)614": "{{i18n: Xavier.gift.greentea}}",
         "AcceptGift_(O)735": "{{i18n: Xavier.gift.beanhotpot}}"
       }
+    },
+    {
+      "LogName": "Xavier engagement dialogue",
+      "Action": "EditData",
+      "Target": "Data/EngagementDialogue",
+      "Entries": {
+        "Xavier0": "{{i18n: Xavier.PostEngaged0}}",
+        "Xavier1": "{{i18n: Xavier.PostEngaged1}}"
+      }
+    },
+    {
+      // Blue Jazz — first gift: the big sea-lavender moment (also sets a flag so later gifts vary)
+      "LogName": "Blue Jazz first gift",
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Xavier",
+      "Entries": { "AcceptGift_(O)597": "{{i18n: Xavier.gift.bluejazz}}" },
+      "When": { "PLAYER_HAS_MAIL Current XavierBlueJazzFirst Received": false }
+    },
+    {
+      // Blue Jazz — later gifts: random pool
+      "LogName": "Blue Jazz later gifts (random)",
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Xavier",
+      "Entries": { "AcceptGift_(O)597": "{{i18n: Xavier.gift.bluejazz._later}}" },
+      "When": { "PLAYER_HAS_MAIL Current XavierBlueJazzFirst Received": true }
     }
   ]
 }

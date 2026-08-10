@@ -25,13 +25,13 @@
   "Xavier.RejectPendant001": "Have you come to annoy me again?$a",
   "Xavier.RejectPendant002": "I am sorry if I misled you about our relationship. I am not interested.$a",
   "Xavier.PostEngaged0": "We are to be married, right? I thought it was a dream.$l",
-  "Xavier.PostEngaged1": "We could skip the ceremony if you want. I'm ready to be married to you now.$l".  
+  "Xavier.PostEngaged1": "We could skip the ceremony if you want. I'm ready to be married to you now.$l",  
   "Xavier.WeddingDay": "Today is the day we make our vows, {{Nickname}}. Like the universe, our vows will endure until the end of time.$l",
   "Xavier.Divorced": "...So. I thought I'd prepared better for this. I'll manage. I always do.$s",
   "Xavier.BreakUp": "...I see. I thought— it's fine. Distance is something I'm good at.$s",
  
   "spousejealous_Xavier1": "Talking to {0}? Does he train you in combat too? What's next, he'll watch the stars with you?$a",
-  "spousejealous_Xavier2": "I saw you with {0}. Don't forget where your santuary is, {{Nickname}}$s",
+  "spousejealous_Xavier2": "I saw you with {0}. Don't forget where your sanctuary is, {{Nickname}}.$s",
   "spousejealous_Xavier3": "What is this gift from {0}. Is this what counts as courtship these days?$a",
   "spousejealous_Xavier4": "Did {0} give you that? I can gift you a better one. Here I'll return it to them.$h",
   //Gift Reactions
@@ -42,12 +42,13 @@
   "Xavier.gift.greentea":  "A cup of honey milk tea? For me?$l",
   "Xavier.gift.strawberry": "Strawberries. You saved some for me after all. Thank you, {{Nickname}}.$h",
   "Xavier.gift.beanhotpot":"You made this? This one is even better than the bean hotpot at Hippity hoppity hotpot diner.$h",
-  "Xavier.gift.luckylunch": "I'm supposed to eat it?$u#$e# Oh, it's good luck. That should help when I'm in the mines $h",
+  "Xavier.gift.luckylunch": "I'm supposed to eat it?$u#$e# Oh, it's good luck. That should help when I'm in the mines.$h",
   "Xavier.gift.bunnyplush": "$c 0.333#A rabbit. Soft, quiet, and prone to sleeping at inconvenient hours. I cannot imagine why it reminded you of me.#$e#$c 0.5#A little bunny... You should know they bite when provoked.#$e#A little bunny. I think I've seen this one in a dream... It was rather difficult to catch.",
-  "Xavier.gift.bluejazz": "Is this...$u#$e# Where I come from, we had these. Wavyleaf Sea Lavender.$s#$e# I planted them for someone.$s#$e# She never returned to see them in bloom.$s#$e# Getting this from you all these years later. And you're the one who brings it to me.$l",
+  "Xavier.gift.bluejazz": "Is this...$u#$e# Where I come from, we had these. Wavyleaf Sea Lavender.$s#$e# I planted them for someone.$s#$e# She never returned to see them in bloom.$s#$e# Getting this from you all these years later. And you're the one who brings it to me.$l#$action AddMail Current XavierBlueJazzFirst received",
   "Xavier.gift.bluejazz.later1": "Another of the little blue flowers? This one is so delicate. I'll keep it safe until it blooms.$h",
   "Xavier.gift.bluejazz.later2": "You're beautiful.$h#$e# It's beautiful. The flower. I meant to say.$s",
   "Xavier.gift.bluejazz.later3": "Another? These flowers remind me of Uluru. I'd love to take you there someday.$l",
+  "Xavier.gift.bluejazz._later": "{{Random: {{i18n: Xavier.gift.bluejazz.later1}}, {{i18n: Xavier.gift.bluejazz.later2}}, {{i18n: Xavier.gift.bluejazz.later3}} }}",
   "Xavier.gift.bread": "$c 0.333#...Not bread.#$e#$c 0.5#Bread. Did one of your neighbors make this?#$e#I'll have this with you. There's no need to share it with anyone else.", 
   "Xavier.gift.love":      "...You didn't have to. But I'm glad you did.$h",
   "Xavier.gift.like":      "Thank you.",
@@ -132,8 +133,8 @@
   "Jas.XavierArrival": "Xavier made little lights that looked like fireflies. He said the next time he'd give me bunny ears.",
   //Reactions in Town
   "Xavier.MovieInvite": "A film? With you? Sure.$h",
-  "dialogue.HitBySlingtshot": "Stick to melee. Your aim with that thing is terrible.$a",
-  "dialogue.DumpsterDiverComment": "People throw many useful things away. But I would avoid being seen doing that.$s",  
+  "Xavier.HitBySlingshot": "Stick to melee. Your aim with that thing is terrible.$a",
+  "Xavier.DumpsterDiveComment": "People throw many useful things away. But I would avoid being seen doing that.$s",
   //Origional Itemsd
   "item.BunnyPlush.name": "Bunny Plushie",
   "item.Windchimes.name": "Clay Windchimes"
