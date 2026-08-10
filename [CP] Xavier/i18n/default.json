@@ -28,10 +28,11 @@
   "Xavier.gift.flower": "A flower's birthday is the day it blooms. ...I suppose we should celebrate.$l",
   "Xavier.gift.battery":   "A battery. A little spark of light lives in here. Thank you.$u",
   "Xavier.gift.cherry":    "Cherries. These are my favorite fruit. Are they your favorite too? $h",
-  "Xavier.gift.greentea":  "Honey milk tea? For me? How did you know, {{Nickname}}? $l",
+  "Xavier.gift.greentea":  "A cup of honey milk tea? For me?$l",
   "Xavier.gift.strawberry": "Strawberries. You saved some for me after all. Thank you, {{Nickname}}.$h",
   "Xavier.gift.beanhotpot":"Bean hotpot. ...This is a personal favorite of mine. Did Marlon tell you?$s",
   "Xavier.gift.bunnyplush": "$c 0.333#A rabbit. Soft, quiet, and prone to sleeping at inconvenient hours. I cannot imagine why it reminded you of me.#$e#$c 0.5#A little bunny... You should know they bite when provoked.#$e#A little bunny. I think I've seen this one in a dream... It was rather difficult to catch.",
+  "Xavier.gift.bluejazz": "Is this... oh it's so similar. It's a Blue Jazz? It's similar to a flower called Wavyleaf Sea Lavender.$s#$e# I planted them for someone. Someone I liked very much.$l#$e# She never returned to see them in bloom.$s Getting this from you is... well... it means a lot to me.$l"
   "Xavier.gift.bread": "$c 0.333#...Not bread.#$e#$c 0.5#Bread. Did one of your neighbors make this?#$e#I'll have this with you. There's no need to share it with anyone else.", 
   "Xavier.gift.love":      "...You didn't have to. But I'm glad you did.$h",
   "Xavier.gift.like":      "Thank you.",
