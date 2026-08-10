@@ -46,7 +46,7 @@
       "Action": "EditData",
       "Target": "Characters/Dialogue/Xavier",
       "Entries": { "AcceptGift_(O)597": "{{i18n: Xavier.gift.bluejazz}}" },
-      "When": { "PLAYER_HAS_MAIL Current XavierBlueJazzFirst Received": false }
+      "Condition": "!PLAYER_HAS_MAIL Current XavierBlueJazzFirst Received"
     },
     {
       // Blue Jazz — later gifts: random pool
@@ -54,7 +54,7 @@
       "Action": "EditData",
       "Target": "Characters/Dialogue/Xavier",
       "Entries": { "AcceptGift_(O)597": "{{i18n: Xavier.gift.bluejazz._later}}" },
-      "When": { "PLAYER_HAS_MAIL Current XavierBlueJazzFirst Received": true }
+      "Condition": "PLAYER_HAS_MAIL Current XavierBlueJazzFirst Received"
     }
   ]
 }
