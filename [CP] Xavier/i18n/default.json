@@ -7,7 +7,7 @@
   "Xavier.Thu": "Gunther's archives go back further than the Guild's. Older than Linkon, some of them.$s",
   "Xavier.Fri": "Your town is loud on Fridays.$s",
   "Xavier.Sat": "I fell asleep by the river. A rabbit stayed beside me. I'm not sure which of us was keeping watch.$h",
-  "Xavier.Sun": "I checked the flowers this morning. Nothing yet. ...That was an hour ago. Should we check again now? $h",
+  "Xavier.Sun": "I checked the flowers this morning. Nothing yet.$s#$e#...That was an hour ago. Should we check again now? $h",
 
   "Xavier.Sun.spring": "The flowers haven't bloomed yet. I checked. More than once.",
   "Xavier.Sun.spring_rain": "The flowers should appreciate the rain. We can celebrate when they bloom.",
@@ -32,7 +32,10 @@
   "Xavier.gift.strawberry": "Strawberries. You saved some for me after all. Thank you, {{Nickname}}.$h",
   "Xavier.gift.beanhotpot":"You made this? This one is even better than the bean hotpot at Hippity hoppity hotpot diner.$h",
   "Xavier.gift.bunnyplush": "$c 0.333#A rabbit. Soft, quiet, and prone to sleeping at inconvenient hours. I cannot imagine why it reminded you of me.#$e#$c 0.5#A little bunny... You should know they bite when provoked.#$e#A little bunny. I think I've seen this one in a dream... It was rather difficult to catch.",
-  "Xavier.gift.bluejazz": "Is this...$u#$e# Where I come from, we had these. Wavyleaf Sea Lavender.$s#$e# I planted them for someone.$s#$e# She never returned to see them in bloom.$s#$e# Getting this from you all these years later. And you're the one who brings it to me.$l"
+  "Xavier.gift.bluejazz": "Is this...$u#$e# Where I come from, we had these. Wavyleaf Sea Lavender.$s#$e# I planted them for someone.$s#$e# She never returned to see them in bloom.$s#$e# Getting this from you all these years later. And you're the one who brings it to me.$l",
+  "Xavier.gift.bluejazz.later1": "Another of the little blue flowers? This one is so delicate. I'll keep it safe until it blooms.$h",
+  "Xavier.gift.bluejazz.later2": "You're beautiful.$h#$e# It's beautiful. The flower. I meant to say. The flower is quite beautiful$s",
+  "Xavier.gift.bluejazz.later3": "Another? These flowers remind me of Uluru. I'd love to take you there someday.$l",
   "Xavier.gift.bread": "$c 0.333#...Not bread.#$e#$c 0.5#Bread. Did one of your neighbors make this?#$e#I'll have this with you. There's no need to share it with anyone else.", 
   "Xavier.gift.love":      "...You didn't have to. But I'm glad you did.$h",
   "Xavier.gift.like":      "Thank you.",
