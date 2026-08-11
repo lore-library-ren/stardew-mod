@@ -7,6 +7,7 @@
   ],
 
   "Changes": [
+    { "LogName": "Load Xavier dialogue asset (stub)", "Action": "Load", "Target": "Characters/Dialogue/Xavier", "FromFile": "assets/Dialogue.json" },
     {
       "Action": "Include",
       "FromFile": "data/character.json, data/gifts.json, data/schedule.json, data/dialogue.json, data/events.json, data/town_reactions.json, data/furniture.json, data/animations.json, data/strings.json"
