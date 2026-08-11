@@ -28,8 +28,9 @@
         "AcceptGift_(O)613": "{{i18n: Xavier.gift.apple}}",
         "AcceptGift_(O)638": "{{i18n: Xavier.gift.cherry}}",
         "AcceptGift_(O)614": "{{i18n: Xavier.gift.greentea}}",
-        "AcceptGift_(O)735": "{{i18n: Xavier.gift.beanhotpot}}",
-        "AcceptGift_(O)204": "{{i18n: Xavier.gift.luckylunch}}"
+        "AcceptGift_(O)207": "{{i18n: Xavier.gift.beanhotpot}}",
+        "AcceptGift_(O)204": "{{i18n: Xavier.gift.luckylunch}}",
+        "AcceptGift_(O)597": "{{i18n: Xavier.gift.bluejazz}}"
       }
     },
     {
@@ -40,22 +41,6 @@
         "Xavier0": "{{i18n: Xavier.PostEngaged0}}",
         "Xavier1": "{{i18n: Xavier.PostEngaged1}}"
       }
-    },
-    {
-      // Blue Jazz — first gift: the big sea-lavender moment (also sets a flag so later gifts vary)
-      "LogName": "Blue Jazz first gift",
-      "Action": "EditData",
-      "Target": "Characters/Dialogue/Xavier",
-      "Entries": { "AcceptGift_(O)597": "{{i18n: Xavier.gift.bluejazz}}" },
-      "Condition": "!PLAYER_HAS_MAIL Current XavierBlueJazzFirst Received"
-    },
-    {
-      // Blue Jazz — later gifts: random pool
-      "LogName": "Blue Jazz later gifts (random)",
-      "Action": "EditData",
-      "Target": "Characters/Dialogue/Xavier",
-      "Entries": { "AcceptGift_(O)597": "{{i18n: Xavier.gift.bluejazz._later}}" },
-      "Condition": "PLAYER_HAS_MAIL Current XavierBlueJazzFirst Received"
     }
   ]
 }

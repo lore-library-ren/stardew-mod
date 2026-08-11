@@ -9,7 +9,7 @@
         // QUALIFIED ids: (O)object  (F)furniture.  Negative = category (-5 meals, -4 flowers, -79/-80 edible, -2 minerals).
         // Themed: battery (engineer), starfruit (space), flowers (gardener),
         //         + favorites: cherry, green tea, bean hotpot.
-        "Xavier": "{{i18n: Xavier.gift.love}}/(O)268 (O)787 (O)613 (O)638 (O)614 (O)735/{{i18n: Xavier.gift.like}}/-5 -7 -4 -79 -80/{{i18n: Xavier.gift.dislike}}/(O)167/{{i18n: Xavier.gift.hate}}/(O)168 (O)172/{{i18n: Xavier.gift.neutral}}/-2"
+        "Xavier": "{{i18n: Xavier.gift.love}}/(O)268 (O)787 (O)613 (O)638 (O)614 (O)207/{{i18n: Xavier.gift.like}}/-5 -7 -4 -79 -80/{{i18n: Xavier.gift.dislike}}/(O)167/{{i18n: Xavier.gift.hate}}/(O)168 (O)172/{{i18n: Xavier.gift.neutral}}/-2"
       }
     }
   ]
